@@ -1,14 +1,11 @@
 {
-	"geode": "4.0.0",
+	"geode": "6.1.0",
 	"gd": {
-		"win": "2.2074",
-		"android": "2.2074",
-		"mac": "2.2074",
-		"ios": "2.2074"
+		"win": "2.2091"
 	},
-	"id": "yourname.firstmod",
+	"id": "billwilliamcowan.firstmod",
 	"name": "My First Mod",
 	"version": "v1.0.0",
-	"developer": "YourName",
+	"developer": "billwilliamcowan-art",
 	"description": "My first Geometry Dash mod built with Geode."
 }
