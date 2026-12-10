@@ -4,11 +4,17 @@
 using namespace geode::prelude;
 
 class $modify(MyMenuLayer, MenuLayer) {
-    void onMoreGames(CCObject* sender) {
+    bool init() {
+        if (!MenuLayer::init()) {
+            return false;
+        }
+
         FLAlertLayer::create(
             "It Works!",
             "You just built your first Geode mod!",
             "Awesome"
         )->show();
+
+        return true;
     }
 };
